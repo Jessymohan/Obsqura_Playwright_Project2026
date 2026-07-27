@@ -1,0 +1,31 @@
+[
+
+{
+    "testName": "Login with valid credentials",
+    "username": "jessysarath123",
+    "password": "12345678910"
+},
+
+
+{
+    "testName": "Login with invalid username and valid password",
+    "username": "jessysarath@",
+    "password": "12345678910"
+
+},
+
+{
+    "testName": "Login with valid username and invalid password",
+    "username": "jessysarath123",
+    "password": "123456789"
+
+},
+
+{
+    "testName": "Login with invalid credentials",
+    "username": "jessysarath12",
+    "password": "123456789"
+
+}
+
+]
